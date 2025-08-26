@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "Manager's API Client"
+version = "2.3"
+description = ""
+authors = ["Spotware <support@spotware.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+protobuf = "^4.25.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
